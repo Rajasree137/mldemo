@@ -1,0 +1,9 @@
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import sklearn
+
+print("Python ML Environment Ready!")
+print("NumPy:", np.__version__)
+print("Pandas:", pd.__version__)
+print("Scikit-learn:", sklearn.__version__)
